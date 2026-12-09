@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: "8.9"
       - name: Unzip the project
-        run: unzip -o ThreadScanAI.zip
+        run: unzip -o "$(ls ThreadScanAI*.zip* | head -1)"
       - name: Build
         working-directory: ThreadScanAI
         run: gradle assembleDebug --no-daemon --stacktrace
